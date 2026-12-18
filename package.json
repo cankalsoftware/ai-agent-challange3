@@ -21,7 +21,7 @@
     "ai": "^4.3.19",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
-    "convex": "^1.19.5",
+    "convex": "^1.48.0",
     "googleapis": "^146.0.0",
     "lucide-react": "^0.477.0",
     "next": "^15.5.27",
